@@ -1,0 +1,32 @@
+[
+    {
+      "id": 1,
+      "nome": "Blusa Renda Filé",
+      "preco": 41.99,
+      "descricao": "Blusa artesanal em renda filé."
+    },
+    {
+      "id": 2,
+      "nome": "Xô-boi Natural Couro 100%",
+      "preco": 88.99,
+      "descricao": "Xô-boi feito de couro natural 100%."
+    },
+    {
+      "id": 3,
+      "nome": "Bolsa de Palha Artesanal",
+      "preco": 48.99,
+      "descricao": "Bolsa artesanal feita de palha."
+    },
+    {
+      "id": 4,
+      "nome": "Sousplat Bordado Filé",
+      "preco": 39.99,
+      "descricao": "Sousplat decorativo bordado em filé."
+    },
+    {
+      "id": 5,
+      "nome": "Filtro de Barro - 8 Litros",
+      "preco": 179.99,
+      "descricao": "Filtro de barro com capacidade de 8 litros."
+    }
+  ]
